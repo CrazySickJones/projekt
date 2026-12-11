@@ -8,12 +8,12 @@ class Plansza:
         wzorzec = list(range(1, self.wielkosc * self.wielkosc)) + [0] # Sprawdzamy, czy kafelki są ułożone w kolejności wzorca jeśli tak, otrzymujemy True jeśli nie False
         return self.kafelki == wzorzec
     def pokaz(self):
-        for r in range(self.wielkosc): # w tej pętli przekształcamy listę kafelków w wiersze i kolumny, Zorianko moja
+        for r in range(self.wielkosc): # w tej pętli przekształcamy listę kafelków w wiersze i kolumny
             poczatek = r * self.wielkosc
             koniec = poczatek + self.wielkosc
             wiersz = self.kafelki[poczatek:koniec]
             teksty = []
-            for liczba in wiersz: # a tutaj wyrównujemy tekst kafelków żeby nie był rozlazły i się ładnie wszystko prezentowało misiaczku
+            for liczba in wiersz: # a tutaj wyrównujemy tekst kafelków żeby nie był rozlazły i się ładnie wszystko prezentowało
                 if liczba == 0:
                     teksty.append(" .")
                 else:
