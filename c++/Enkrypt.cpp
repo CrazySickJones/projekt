@@ -1,3 +1,6 @@
+/* KOMPILACJA - g++ Enkrypt.cpp -o Enkrypt -lssl -lcrypto
+    .\Enkrypt */
+
 #include <iostream>
 #include <fstream>
 #include <string>
