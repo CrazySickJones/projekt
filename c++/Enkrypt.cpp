@@ -268,7 +268,8 @@ int main() {
         szyfr = new ChaChaSzyfr(klucz);
     }
     else {
-        cout << "Wybierz między 1 a 2";
+        cout << "Wybierz miedzy 1 a 2";
+        return 0;
     }
 
     cout << "Podaj haslo: ";
